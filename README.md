@@ -40,3 +40,11 @@ Overall, the Interactive Quiz Application successfully demonstrates the implemen
 - Responsive Web Design
 - DOM Manipulation
 - Event Handling
+
+  ## OUTPUTS:
+
+  <img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/618dc173-cc23-4d5c-8fd8-1016de76e1fe" />
+  
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/e25b1971-8d07-4d33-af86-dd6357c10cc1" />
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/bece8297-9b9d-421a-95ec-d72cb20fb351" />
