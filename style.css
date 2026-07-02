@@ -1,0 +1,317 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+    135deg,
+    #4F46E5,
+    #7C3AED,
+    #06B6D4);
+
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:900px;
+}
+
+/* Screens */
+
+.screen{
+    display:none;
+}
+
+.screen.active{
+    display:block;
+}
+
+/* Welcome Screen */
+
+.welcome-box{
+    background:white;
+    padding:60px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+    animation:fadeIn .8s ease;
+}
+
+.welcome-box h1{
+    font-size:3rem;
+    color:#4F46E5;
+    margin-bottom:20px;
+}
+
+.welcome-box h3{
+    color:#7C3AED;
+    margin-bottom:25px;
+    font-size:1.5rem;
+}
+
+.welcome-box p{
+    max-width:650px;
+    margin:auto;
+    line-height:1.8;
+    color:#444;
+    margin-bottom:30px;
+}
+
+footer{
+    margin-top:30px;
+    color:#666;
+    font-size:14px;
+}
+
+/* Buttons */
+
+button{
+    border:none;
+    cursor:pointer;
+    padding:15px 30px;
+    border-radius:50px;
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+    color:white;
+    background:#4F46E5;
+    margin:10px;
+}
+
+button:hover{
+    transform:translateY(-4px);
+}
+
+/* Level Screen */
+
+.level-box{
+    background:white;
+    padding:60px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+    animation:fadeIn .8s ease;
+}
+
+.level-box h2{
+    margin-bottom:40px;
+    color:#4F46E5;
+}
+
+.easy-btn{
+    background:#22C55E;
+}
+
+.medium-btn{
+    background:#F59E0B;
+}
+
+.hard-btn{
+    background:#EF4444;
+}
+
+/* Quiz Card */
+
+.quiz-card{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+    animation:fadeIn .5s ease;
+}
+
+.quiz-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+#question-number{
+    color:#4F46E5;
+}
+
+#timer{
+    background:#EF4444;
+    color:white;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    font-size:20px;
+}
+
+/* Progress Bar */
+
+.progress{
+    width:100%;
+    height:12px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:25px;
+}
+
+#progress-bar{
+    width:0%;
+    height:100%;
+    background:#22C55E;
+    transition:.5s;
+}
+
+/* Question */
+
+#question{
+    margin-bottom:25px;
+    color:#222;
+}
+
+/* Options */
+
+.option{
+    display:block;
+    width:100%;
+    margin:12px 0;
+    text-align:left;
+    background:#EEF2FF;
+    color:#111;
+    border-radius:12px;
+    padding:15px;
+}
+
+.option:hover{
+    background:#C7D2FE;
+}
+
+/* Feedback */
+
+#feedback{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:600;
+    text-align:center;
+}
+
+/* Certificate */
+
+.certificate{
+    background:white;
+    border:10px solid gold;
+    border-radius:25px;
+    padding:50px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+    animation:zoomIn .8s ease;
+}
+
+.certificate h1{
+    color:#4F46E5;
+    margin-bottom:20px;
+}
+
+.certificate-subtitle{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.student-name{
+    color:#7C3AED;
+    font-size:35px;
+    margin:20px 0;
+}
+
+#stars{
+    font-size:40px;
+    margin-top:20px;
+}
+
+#score{
+    color:#22C55E;
+    margin-top:15px;
+    font-size:32px;
+}
+
+#result-message{
+    margin-top:20px;
+    color:#333;
+}
+
+.certificate-footer{
+    margin-top:50px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.certificate-footer div{
+    width:180px;
+}
+
+.certificate-footer hr{
+    border:1px solid #000;
+    margin-bottom:5px;
+}
+
+/* Animations */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes zoomIn{
+
+    from{
+        opacity:0;
+        transform:scale(.7);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .welcome-box,
+    .level-box,
+    .quiz-card,
+    .certificate{
+        padding:25px;
+    }
+
+    .welcome-box h1{
+        font-size:2rem;
+    }
+
+    .certificate-footer{
+        flex-direction:column;
+        align-items:center;
+        gap:25px;
+    }
+
+}

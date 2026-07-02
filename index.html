@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Welcome Screen -->
+    <div id="welcome-screen" class="screen active">
+
+        <div class="welcome-box">
+
+            <h1>🎯 Welcome to QuizMaster</h1>
+
+            <h3>Think. Answer. Learn. Repeat.</h3>
+
+            <p>
+                Welcome to the Interactive Quiz Application.
+                Explore a variety of questions, challenge your
+                knowledge, and receive instant feedback on your answers.
+                Track your score and see how well you perform.
+            </p>
+
+            <button onclick="showLevels()">
+                Get Started
+            </button>
+
+            <footer>
+                Designed for Learning and Growth
+            </footer>
+
+        </div>
+
+    </div>
+
+    <!-- Difficulty Screen -->
+    <div id="level-screen" class="screen">
+
+        <div class="level-box">
+
+            <h2>Choose Your Challenge Level</h2>
+
+            <button class="easy-btn"
+                    onclick="startQuiz('easy')">
+                🟢 Easy Level
+            </button>
+
+            <button class="medium-btn"
+                    onclick="startQuiz('medium')">
+                🟡 Medium Level
+            </button>
+
+            <button class="hard-btn"
+                    onclick="startQuiz('hard')">
+                🔴 Hard Level
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="screen">
+
+        <div class="quiz-card">
+
+            <div class="quiz-header">
+
+                <h3 id="question-number">
+                    Question 1 of 10
+                </h3>
+
+                <div id="timer">
+                    15
+                </div>
+
+            </div>
+
+            <div class="progress">
+
+                <div id="progress-bar"></div>
+
+            </div>
+
+            <h2 id="question">
+                Question Here
+            </h2>
+
+            <div id="options"></div>
+
+            <p id="feedback"></p>
+
+        </div>
+
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="screen">
+
+        <div class="certificate">
+
+            <h1>🏆 Certificate of Achievement</h1>
+
+            <p class="certificate-subtitle">
+                This certificate is proudly presented to
+            </p>
+
+            <h2 class="student-name">
+                QuizMaster Player
+            </h2>
+
+            <p>
+                For successfully completing the QuizMaster Challenge
+            </p>
+
+            <h2 id="stars"></h2>
+
+            <h2 id="score"></h2>
+
+            <h3 id="result-message"></h3>
+
+            <div class="certificate-footer">
+
+                <div>
+                    <hr>
+                    <p>QuizMaster</p>
+                </div>
+
+                <div>
+                    <hr>
+                    <p>Achievement Award</p>
+                </div>
+
+            </div>
+
+            <button onclick="restartQuiz()">
+                Play Again
+            </button>
+
+            <button onclick="showLevelsAgain()">
+                Choose Another Level
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
